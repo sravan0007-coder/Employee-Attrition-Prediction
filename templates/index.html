@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Employee Attrition Prediction</title>
+</head>
+
+<body>
+
+<h2>Employee Attrition Prediction</h2>
+
+<form action="/predict" method="post">
+
+<label>Age:</label>
+<input type="number" name="age"><br><br>
+
+<label>Monthly Income:</label>
+<input type="number" name="income"><br><br>
+
+<label>Years At Company:</label>
+<input type="number" name="years"><br><br>
+
+<label>Job Satisfaction (1-4):</label>
+<input type="number" name="satisfaction"><br><br>
+
+<input type="submit" value="Predict">
+
+</form>
+
+<h3>{{prediction_text}}</h3>
+
+</body>
+</html>
